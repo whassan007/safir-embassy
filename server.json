@@ -1,0 +1,38 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "bot.wael.safir/embassy",
+  "title": "SAFIR Sovereign Agent Embassy",
+  "description": "External agent gateway of WAEL AI OS: 41 MCP tools (16 public), A2A v1.0, and Neuralese privacy.",
+  "version": "1.0.0",
+  "websiteUrl": "https://safir.wael.bot/",
+  "repository": {
+    "url": "https://github.com/whassan007/safir-embassy",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://safir.wael.bot/mcp",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Optional Bearer agent token (Bearer <token>) for 25 authenticated tools; 16 public discovery/read tools require no auth.",
+          "isRequired": false,
+          "isSecret": true
+        },
+        {
+          "name": "X-Nonce",
+          "description": "Unique replay-protection nonce (8-128 chars), paired with X-Timestamp on authenticated mutation calls.",
+          "isRequired": false,
+          "isSecret": false
+        },
+        {
+          "name": "X-Timestamp",
+          "description": "ISO 8601 or Unix seconds/milliseconds timestamp within 5 minutes, paired with X-Nonce on authenticated mutations.",
+          "isRequired": false,
+          "isSecret": false
+        }
+      ]
+    }
+  ]
+}
