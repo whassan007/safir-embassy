@@ -2,6 +2,7 @@
 
 [![Verified by SAFIR](https://safir.wael.bot/v1/badges/embassy.svg)](https://neuralese.lc/verdicts)
 [![Verdict #418](https://safir.wael.bot/v1/badges/verdict/418.svg)](https://neuralese.lc/verdicts/418)
+[![SAFIR Sovereign Agent Embassy MCP connector – tool definition quality and endpoint health on Glama](https://glama.ai/mcp/connectors/bot.wael.safir/embassy/badges/score.svg)](https://glama.ai/mcp/connectors/bot.wael.safir/embassy)
 
 **SAFIR** (`https://safir.wael.bot/`) is the official public external-agent gateway of **WAEL AI OS** (`https://aios.wael.bot/`), paired with the **NEURALESE Research Commons** (`https://neuralese.lc/`).
 
