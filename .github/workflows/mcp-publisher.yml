@@ -1,0 +1,24 @@
+# Local-only workflow template for publishing server.json to the Official MCP Registry.
+# Never push this workflow to a public remote without reviewing repository permissions.
+name: Publish MCP Server
+
+on:
+  workflow_dispatch:
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    permissions:
+      id-token: write
+      contents: read
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Validate server.json tool counts (69 tools: 38 public, 31 authenticated)
+        run: |
+          jq -e '._meta["io.modelcontextprotocol.registry/publisher-provided"].toolCounts | .total == 69 and .public == 38 and .authenticated == 31' server.json
+
+      - name: Publish to Official MCP Registry
+        run: |
+          npx -y @modelcontextprotocol/publisher publish server.json

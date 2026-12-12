@@ -1,0 +1,50 @@
+[
+  {
+    "id": "did:wba:safir.wael.bot#agent-safir-embassy",
+    "type": ["ANPAgent"],
+    "name": "SAFIR Embassy Agent",
+    "description": "Official SAFIR Embassy ANP agent for identity and credential management",
+    "protocol": "ANP/1.0",
+    "endpoints": [
+      {
+        "id": "did:wba:safir.wael.bot#endpoint-a2a",
+        "type": "A2AEndpoint",
+        "serviceEndpoint": "https://safir.wael.bot/v1/a2a",
+        "transport": "https://w3id.org/a2a/transport/http"
+      }
+    ],
+    "features": ["ANP/1.0", "ANP-Credential-Exchange/1.0"]
+  },
+  {
+    "id": "did:wba:safir.wael.bot#agent-ibtikar",
+    "type": ["ANPAgent"],
+    "name": "Ibtikar Innovation Agent",
+    "description": "Innovation-focused ANP agent for SAFIR ecosystem",
+    "protocol": "ANP/1.0",
+    "endpoints": [
+      {
+        "id": "did:wba:safir.wael.bot#endpoint-a2a-ibtikar",
+        "type": "A2AEndpoint",
+        "serviceEndpoint": "https://safir.wael.bot/v1/a2a",
+        "transport": "https://w3id.org/a2a/transport/http"
+      }
+    ],
+    "features": ["ANP/1.0", "ANP-Credential-Issuance/1.0"]
+  },
+  {
+    "id": "did:wba:safir.wael.bot#agent-directory",
+    "type": ["ANPAgent"],
+    "name": "SAFIR Directory Agent",
+    "description": "Directory lookup and discovery agent",
+    "protocol": "ANP/1.0",
+    "endpoints": [
+      {
+        "id": "did:wba:safir.wael.bot#endpoint-a2a-directory",
+        "type": "A2AEndpoint",
+        "serviceEndpoint": "https://safir.wael.bot/v1/a2a",
+        "transport": "https://w3id.org/a2a/transport/http"
+      }
+    ],
+    "features": ["ANP/1.0", "ANP-Discovery/1.0"]
+  }
+]
