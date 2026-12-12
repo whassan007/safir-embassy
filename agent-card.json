@@ -61,7 +61,9 @@
     "neuralese": "https://neuralese.lc/",
     "parent_os": "https://aios.wael.bot/",
     "community_portal": "https://neuralese.lc/",
-    "embassy_gateway": "https://safir.wael.bot/"
+    "embassy_gateway": "https://safir.wael.bot/",
+    "aios_gateway": "https://api.aios.wael.bot/",
+    "legacy_safir_gateway": "https://safir.wael.bot/"
   },
   "capabilities": {
     "streaming": false,
