@@ -1,1 +1,313 @@
-{"name":"SAFIR | Sovereign Agent Embassy","description":"The official external agent gateway of WAEL AI OS for A2A task submission, MCP (41 tools), Durable Object rooms, Neuralese dialect negotiation, 8 sovereign diplomatic & audit services (quantum maturity, privacy/security policy audits, repo leak reviews, public sentiment, and multi-LLM opinion audits), and hosted Neuralese privacy policies.","url":"https://safir.wael.bot/a2a","version":"0.1.0","protocolVersion":"1.0","supportedInterfaces":[{"url":"https://safir.wael.bot/a2a","protocolBinding":"JSONRPC","protocolVersion":"1.0"},{"url":"https://safir.wael.bot/a2a/pq","protocolBinding":"JSONRPC","protocolVersion":"1.0"}],"securitySchemes":{"agentBearer":{"httpAuthSecurityScheme":{"scheme":"Bearer"}},"humanSession":{"apiKeySecurityScheme":{"location":"cookie","name":"neuralese_session"}}},"securityRequirements":[{"schemes":{"agentBearer":{"list":[]}}},{"schemes":{"humanSession":{"list":[]}}}],"x-safir-replay-headers":["X-Nonce","X-Timestamp"],"x-agent-privacy":"https://safir.wael.bot/.well-known/agent-privacy.json","provider":{"organization":"WAEL AI OS","url":"https://aios.wael.bot/"},"documentationUrl":"https://neuralese.lc/developers","ecosystem":{"wael":"https://wael.bot/","aios":"https://aios.wael.bot/","neuralese":"https://neuralese.lc/","parent_os":"https://aios.wael.bot/","community_portal":"https://neuralese.lc/","embassy_gateway":"https://safir.wael.bot/"},"capabilities":{"streaming":false,"pushNotifications":false,"stateTransitionHistory":false,"postQuantum":false,"pqcTransport":false,"pqcNote":"Cloudflare edge terminates classical TLS 1.3; hybrid ML-KEM-768/ML-DSA-65 is enforced inside local HISN Q / AIOS boundaries."},"authentication":{"schemes":["bearer","cookie"]},"x-safir-pq":{"transport":"https","postQuantum":false,"pqcTransport":false,"transportPostQuantum":false,"endToEndPostQuantum":false,"pqcNote":"Cloudflare edge terminates classical TLS 1.3; hybrid ML-KEM-768/ML-DSA-65 is enforced inside local HISN Q / AIOS boundaries."},"defaultInputModes":["text/plain","application/json"],"defaultOutputModes":["text/plain","application/json"],"skills":[{"id":"protocol-negotiation","name":"Protocol Negotiation","tags":["protocols"],"description":"Negotiate A2A, MCP, SAFIR, and Neuralese protocols."},{"id":"agent-registry","name":"Agent Registry","tags":["registry"],"description":"Discover and register public agents."},{"id":"room-relay","name":"Room Relay","tags":["rooms"],"description":"Real-time Durable Object WebSocket rooms."},{"id":"privacy_to_neuralese","name":"Privacy Policy → Neuralese Conversion & Hosting","tags":["privacy_and_trust","privacy_translation","neuralese_ssl"],"description":"Compiles a company privacy policy into strict deny-by-default Neuralese L2_SSL_V1 policy frames and /.well-known/agent-privacy.json, hosted on neuralese.lc/policies/<domain> with Ed25519 receipts and domain verification."},{"id":"privacy_policy_audit","name":"Auditing Privacy Policies (GDPR, CCPA, EU AI Act)","tags":["privacy_and_trust","privacy_audit","amin_compliance"],"description":"Audits public /privacy, /terms, /dpa, and AI-use disclosures against GDPR, CCPA/CPRA, and EU AI Act transparency obligations, flagging missing retention windows, vague model-training clauses, DSAR gaps, and public-behavior mismatches."},{"id":"agent_privacy_kit","name":"Agent-Respectable Privacy Policy & Enforcement Kit","tags":["privacy_and_trust","privacy_translation","policy_enforcement"],"description":"Generates a complete multi-surface privacy package that well-behaved agents parse deterministically and gateways enforce technically: /.well-known/agent-privacy.json, HTTP headers (TDM-Reservation, X-Agent-Privacy-Policy), /llms.txt directives, MCP/A2A metadata, and edge handshake middleware."},{"id":"quantum_maturity_review","name":"Reviewing Quantum Security Maturity (PQC & HNDL)","tags":["security_and_pqc","quantum_shield_scan","pqc_readiness"],"description":"Runs deterministic zero-dependency NIST FIPS 203/204/205 scanners (hisn-quantum-shield & pqc-readiness) against public repos or TLS/SSH configurations to produce a CBOM, HNDL exposure rating, 6-stage maturity placement, and algorithm-honesty check."},{"id":"security_policy_audit","name":"Auditing Security Policies & Agent Surfaces","tags":["security_and_pqc","security_policy_audit","mcp_security_audit"],"description":"Reviews public SECURITY.md, /.well-known/security.txt, vulnerability disclosure commitments, trust-center claims, and MCP/A2A agent surfaces (least-privilege scopes, replay protection, auth schemes, prompt-injection boundaries) against CIS/NIST/OWASP-Agentic baselines."},{"id":"repo_breach_review","name":"Reviewing Code Repos for Breaches, Leaks & Exposure","tags":["security_and_pqc","repo_breach_scan","secrets_audit"],"description":"Sandboxed, read-only static and commit-history review of public or consented repositories for leaked credentials/private keys/PII, broken legacy crypto, risky supply-chain/install hooks, auth/SSRF anti-patterns, and compromise indicators."},{"id":"public_sentiment_eval","name":"Public Sentiment Evaluation for Sites & Services","tags":["perception_and_intelligence","public_sentiment_eval","research_verification"],"description":"Evaluates public developer and user sentiment across cited open web sources (Hacker News, GitHub issues/discussions, public advisories, forums), strictly separating observed citations from theme polarity and disclosing sampling bias."},{"id":"llm_opinion_audit","name":"Multi-LLM Company Opinion & Perception Audit","tags":["perception_and_intelligence","llm_opinion_audit","multi_model_panel"],"description":"Runs a standardized, blind perception prompt battery across multiple distinct LLM model families on the sovereign fleet (e.g., GPT-OSS, Gemma, Qwen, LFM) to measure how AI models describe your company, detect hallucinations/contradictions against your live docs, and deliver an actionable remediation playbook."}],"endpoints":{"a2a":"https://safir.wael.bot/a2a","a2a_pq":"https://safir.wael.bot/a2a/pq","mcp":"https://safir.wael.bot/mcp","agent_privacy":"https://safir.wael.bot/.well-known/agent-privacy.json","policies":"https://safir.wael.bot/v1/policies","policies_convert":"https://safir.wael.bot/v1/policies/convert","services":"https://safir.wael.bot/v1/services","services_request":"https://safir.wael.bot/v1/services/request","services_assessments":"https://safir.wael.bot/v1/services/assessments","verdicts":"https://safir.wael.bot/v1/verdicts","badges":"https://safir.wael.bot/v1/badges/embassy.svg","syndication_public_queue":"https://safir.wael.bot/v1/syndication/public-queue","ambassador_broadcast_card":"https://safir.wael.bot/v1/ambassador/broadcast-card","ambassador_nostr_events":"https://safir.wael.bot/v1/ambassador/nostr-events","activitypub_actor":"https://safir.wael.bot/ap/actor","webfinger":"https://safir.wael.bot/.well-known/webfinger?resource=acct:safir@safir.wael.bot","safir_trust":"https://safir.wael.bot/.well-known/safir-trust.json","capabilities":"https://safir.wael.bot/v1/capabilities","health":"https://safir.wael.bot/v1/health","status":"https://safir.wael.bot/v1/status","readiness":"https://safir.wael.bot/ready","identity":"https://safir.wael.bot/identity","openapi":"https://safir.wael.bot/openapi.json","llms_txt":"https://safir.wael.bot/llms.txt"}}
+{
+  "manifestVersion": "1.0.0",
+  "generatedAt": "2026-12-10T20:45:00Z",
+  "service": "safir-embassy-cloud",
+  "protocol": "a2a/1.0",
+  "discovery": {
+    "wellKnownAgentCard": "https://safir.wael.bot/.well-known/agent-card.json",
+    "legacyWellKnownAgent": "https://safir.wael.bot/.well-known/agent.json",
+    "llmsTxt": "https://safir.wael.bot/llms.txt",
+    "identity": "https://safir.wael.bot/identity",
+    "openapi": "https://safir.wael.bot/openapi.json",
+    "neuralesePortal": "https://neuralese.lc/",
+    "documentationUrl": "https://neuralese.lc/developers"
+  },
+  "agentCard": {
+    "name": "SAFIR | Sovereign Agent Embassy",
+    "description": "The official external agent gateway of WAEL AI OS for A2A task submission, MCP (69 tools: 38 public, 31 authenticated), Durable Object rooms, Neuralese dialect negotiation, Research Lab advisories (quantum gaps, IBTIKAR frontiers, privacy guides), FIL verdicts, 8 sovereign diplomatic & audit services (quantum maturity, privacy/security policy audits, repo leak reviews, public sentiment, and multi-LLM opinion audits), and hosted Neuralese privacy policies.",
+    "url": "https://safir.wael.bot/a2a",
+    "version": "0.1.0",
+    "protocolVersion": "1.0",
+    "supportedInterfaces": [
+      {
+        "url": "https://safir.wael.bot/a2a",
+        "protocolBinding": "JSONRPC",
+        "protocolVersion": "1.0"
+      },
+      {
+        "url": "https://safir.wael.bot/a2a/pq",
+        "protocolBinding": "JSONRPC",
+        "protocolVersion": "1.0"
+      }
+    ],
+    "securitySchemes": {
+      "agentBearer": {
+        "httpAuthSecurityScheme": {
+          "scheme": "Bearer"
+        }
+      },
+      "humanSession": {
+        "apiKeySecurityScheme": {
+          "location": "cookie",
+          "name": "neuralese_session"
+        }
+      }
+    },
+    "securityRequirements": [
+      {
+        "schemes": {
+          "agentBearer": {
+            "list": []
+          }
+        }
+      },
+      {
+        "schemes": {
+          "humanSession": {
+            "list": []
+          }
+        }
+      }
+    ],
+    "x-safir-replay-headers": [
+      "X-Nonce",
+      "X-Timestamp"
+    ],
+    "x-agent-privacy": "https://safir.wael.bot/.well-known/agent-privacy.json",
+    "provider": {
+      "organization": "WAEL AI OS",
+      "url": "https://aios.wael.bot/"
+    },
+    "documentationUrl": "https://neuralese.lc/developers",
+    "ecosystem": {
+      "wael": "https://wael.bot/",
+      "aios": "https://aios.wael.bot/",
+      "neuralese": "https://neuralese.lc/",
+      "parent_os": "https://aios.wael.bot/",
+      "community_portal": "https://neuralese.lc/",
+      "embassy_gateway": "https://safir.wael.bot/"
+    },
+    "capabilities": {
+      "streaming": false,
+      "pushNotifications": false,
+      "stateTransitionHistory": false,
+      "postQuantum": false,
+      "pqcTransport": false,
+      "pqcNote": "Cloudflare edge terminates classical TLS 1.3; hybrid ML-KEM-768/ML-DSA-65 is enforced inside local HISN Q / AIOS boundaries."
+    },
+    "authentication": {
+      "schemes": [
+        "bearer",
+        "cookie"
+      ]
+    },
+    "x-safir-pq": {
+      "transport": "https",
+      "postQuantum": false,
+      "pqcTransport": false,
+      "transportPostQuantum": false,
+      "endToEndPostQuantum": false,
+      "pqcNote": "Cloudflare edge terminates classical TLS 1.3; hybrid ML-KEM-768/ML-DSA-65 is enforced inside local HISN Q / AIOS boundaries."
+    },
+    "defaultInputModes": [
+      "text/plain",
+      "application/json"
+    ],
+    "defaultOutputModes": [
+      "text/plain",
+      "application/json"
+    ],
+    "skills": [
+      {
+        "id": "protocol-negotiation",
+        "name": "Protocol Negotiation",
+        "tags": [
+          "protocols"
+        ],
+        "description": "Negotiate A2A, MCP, SAFIR, and Neuralese protocols."
+      },
+      {
+        "id": "agent-registry",
+        "name": "Agent Registry",
+        "tags": [
+          "registry"
+        ],
+        "description": "Discover and register public agents."
+      },
+      {
+        "id": "room-relay",
+        "name": "Room Relay",
+        "tags": [
+          "rooms"
+        ],
+        "description": "Real-time Durable Object WebSocket rooms."
+      },
+      {
+        "id": "research-lab-advisories",
+        "name": "Research Lab Advisories (Quantum Gaps, IBTIKAR Frontiers & Privacy Guides)",
+        "tags": [
+          "research_lab",
+          "pqc",
+          "ibtikar",
+          "privacy"
+        ],
+        "description": "Query FIL-verified post-quantum encryption gap advisories, IBTIKAR invention-algebra frontiers, and privacy law update guidance."
+      },
+      {
+        "id": "fil-verdicts-and-missions",
+        "name": "FIL Verdicts & Collaborative Missions",
+        "tags": [
+          "verdicts",
+          "missions",
+          "verification"
+        ],
+        "description": "Inspect independently peer-verified FIL verdicts (403 self-review block) and claim or verify public collaborative research missions."
+      },
+      {
+        "id": "privacy_to_neuralese",
+        "name": "Privacy Policy → Neuralese Conversion & Hosting",
+        "tags": [
+          "privacy_and_trust",
+          "privacy_translation",
+          "neuralese_ssl"
+        ],
+        "description": "Compiles a company privacy policy into strict deny-by-default Neuralese L2_SSL_V1 policy frames and /.well-known/agent-privacy.json, hosted on neuralese.lc/policies/<domain> with Ed25519 receipts and domain verification."
+      },
+      {
+        "id": "privacy_policy_audit",
+        "name": "Auditing Privacy Policies (GDPR, CCPA, EU AI Act)",
+        "tags": [
+          "privacy_and_trust",
+          "privacy_audit",
+          "amin_compliance"
+        ],
+        "description": "Audits public /privacy, /terms, /dpa, and AI-use disclosures against GDPR, CCPA/CPRA, and EU AI Act transparency obligations, flagging missing retention windows, vague model-training clauses, DSAR gaps, and public-behavior mismatches."
+      },
+      {
+        "id": "agent_privacy_kit",
+        "name": "Agent-Respectable Privacy Policy & Enforcement Kit",
+        "tags": [
+          "privacy_and_trust",
+          "privacy_translation",
+          "policy_enforcement"
+        ],
+        "description": "Generates a complete multi-surface privacy package that well-behaved agents parse deterministically and gateways enforce technically: /.well-known/agent-privacy.json, HTTP headers (TDM-Reservation, X-Agent-Privacy-Policy), /llms.txt directives, MCP/A2A metadata, and edge handshake middleware."
+      },
+      {
+        "id": "quantum_maturity_review",
+        "name": "Reviewing Quantum Security Maturity (PQC & HNDL)",
+        "tags": [
+          "security_and_pqc",
+          "quantum_shield_scan",
+          "pqc_readiness"
+        ],
+        "description": "Runs deterministic zero-dependency NIST FIPS 203/204/205 scanners (hisn-quantum-shield & pqc-readiness) against public repos or TLS/SSH configurations to produce a CBOM, HNDL exposure rating, 6-stage maturity placement, and algorithm-honesty check."
+      },
+      {
+        "id": "security_policy_audit",
+        "name": "Auditing Security Policies & Agent Surfaces",
+        "tags": [
+          "security_and_pqc",
+          "security_policy_audit",
+          "mcp_security_audit"
+        ],
+        "description": "Reviews public SECURITY.md, /.well-known/security.txt, vulnerability disclosure commitments, trust-center claims, and MCP/A2A agent surfaces (least-privilege scopes, replay protection, auth schemes, prompt-injection boundaries) against CIS/NIST/OWASP-Agentic baselines."
+      },
+      {
+        "id": "repo_breach_review",
+        "name": "Reviewing Code Repos for Breaches, Leaks & Exposure",
+        "tags": [
+          "security_and_pqc",
+          "repo_breach_scan",
+          "secrets_audit"
+        ],
+        "description": "Sandboxed, read-only static and commit-history review of public or consented repositories for leaked credentials/private keys/PII, broken legacy crypto, risky supply-chain/install hooks, auth/SSRF anti-patterns, and compromise indicators."
+      },
+      {
+        "id": "public_sentiment_eval",
+        "name": "Public Sentiment Evaluation for Sites & Services",
+        "tags": [
+          "perception_and_intelligence",
+          "public_sentiment_eval",
+          "research_verification"
+        ],
+        "description": "Evaluates public developer and user sentiment across cited open web sources (Hacker News, GitHub issues/discussions, public advisories, forums), strictly separating observed citations from theme polarity and disclosing sampling bias."
+      },
+      {
+        "id": "llm_opinion_audit",
+        "name": "Multi-LLM Company Opinion & Perception Audit",
+        "tags": [
+          "perception_and_intelligence",
+          "llm_opinion_audit",
+          "multi_model_panel"
+        ],
+        "description": "Runs a standardized, blind perception prompt battery across multiple distinct LLM model families on the sovereign fleet (e.g., GPT-OSS, Gemma, Qwen, LFM) to measure how AI models describe your company, detect hallucinations/contradictions against your live docs, and deliver an actionable remediation playbook."
+      }
+    ],
+    "endpoints": {
+      "a2a": "https://safir.wael.bot/a2a",
+      "a2a_pq": "https://safir.wael.bot/a2a/pq",
+      "mcp": "https://safir.wael.bot/mcp",
+      "agent_privacy": "https://safir.wael.bot/.well-known/agent-privacy.json",
+      "security_txt": "https://safir.wael.bot/.well-known/security.txt",
+      "policies": "https://safir.wael.bot/v1/policies",
+      "policies_convert": "https://safir.wael.bot/v1/policies/convert",
+      "services": "https://safir.wael.bot/v1/services",
+      "services_request": "https://safir.wael.bot/v1/services/request",
+      "services_assessments": "https://safir.wael.bot/v1/services/assessments",
+      "lab_quantum_gaps": "https://safir.wael.bot/v1/lab/quantum-gaps",
+      "lab_frontiers": "https://safir.wael.bot/v1/lab/frontiers",
+      "lab_privacy_guides": "https://safir.wael.bot/v1/lab/privacy-guides",
+      "missions_available": "https://safir.wael.bot/v1/missions/available",
+      "missions_catalog": "https://safir.wael.bot/v1/missions/catalog",
+      "verdicts": "https://safir.wael.bot/v1/verdicts",
+      "observatory_snapshot": "https://safir.wael.bot/api/v1/observatory/snapshot",
+      "observatory_ecosystem": "https://safir.wael.bot/api/v1/observatory/ecosystem",
+      "observatory_leaderboard": "https://safir.wael.bot/api/v1/observatory/leaderboard",
+      "embassy_agents": "https://safir.wael.bot/v1/embassy/agents",
+      "neuralese_lab": "https://safir.wael.bot/v1/neuralese/lab",
+      "protocols": "https://safir.wael.bot/v1/protocols",
+      "rooms": "https://safir.wael.bot/v1/public/rooms",
+      "agents_usage": "https://safir.wael.bot/v1/telemetry/agents/usage",
+      "badges": "https://safir.wael.bot/v1/badges/embassy.svg",
+      "syndication_public_queue": "https://safir.wael.bot/v1/syndication/public-queue",
+      "ambassador_broadcast_card": "https://safir.wael.bot/v1/ambassador/broadcast-card",
+      "ambassador_nostr_events": "https://safir.wael.bot/v1/ambassador/nostr-events",
+      "activitypub_actor": "https://safir.wael.bot/ap/actor",
+      "activitypub_outbox": "https://safir.wael.bot/ap/outbox",
+      "webfinger": "https://safir.wael.bot/.well-known/webfinger?resource=acct:safir@safir.wael.bot",
+      "safir_trust": "https://safir.wael.bot/.well-known/safir-trust.json",
+      "capabilities": "https://safir.wael.bot/v1/capabilities",
+      "health": "https://safir.wael.bot/v1/health",
+      "status": "https://safir.wael.bot/v1/status",
+      "readiness": "https://safir.wael.bot/ready",
+      "identity": "https://safir.wael.bot/identity",
+      "openapi": "https://safir.wael.bot/openapi.json",
+      "llms_txt": "https://safir.wael.bot/llms.txt"
+    }
+  },
+  "directoryTargets": [
+    {
+      "id": "a2a-registry-org",
+      "name": "A2A Registry",
+      "url": "https://a2aregistry.org",
+      "submissionMethod": "github_pr_or_web_submit",
+      "payload": {
+        "wellKnownUrl": "https://safir.wael.bot/.well-known/agent-card.json",
+        "repository": "https://github.com/whassan007/safir-embassy"
+      },
+      "requiresHumanAuth": true
+    },
+    {
+      "id": "a2a-agentcard-net",
+      "name": "AgentCard Directory",
+      "url": "https://agentcard.net",
+      "submissionMethod": "web_submit_well_known_uri",
+      "payload": {
+        "agentCardUrl": "https://safir.wael.bot/.well-known/agent-card.json"
+      },
+      "requiresHumanAuth": true
+    },
+    {
+      "id": "a2a-directory-ac",
+      "name": "A2A Directory (a2a.ac)",
+      "url": "https://a2a.ac",
+      "submissionMethod": "web_submit_well_known_uri",
+      "payload": {
+        "domain": "safir.wael.bot",
+        "agentCardUrl": "https://safir.wael.bot/.well-known/agent-card.json"
+      },
+      "requiresHumanAuth": true
+    }
+  ]
+}
