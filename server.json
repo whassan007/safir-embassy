@@ -2,9 +2,9 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "bot.wael.safir/embassy",
   "title": "WAEL AI OS — Agent Gateway (SAFIR)",
-  "description": "WAEL AI OS agent gateway: 69 MCP tools (38 public, 31 auth), 13 A2A skills, Neuralese privacy hosting, verified receipts.",
-  "version": "1.1.0",
-  "websiteUrl": "https://safir.wael.bot/",
+  "description": "WAEL AI OS agent gateway: 88 MCP tools (51 public, 37 auth) on /mcp plus 5 focused MCP endpoints (/mcp/innovation, /mcp/sovereignty, /mcp/privacy, /mcp/research, /mcp/conference), 14 A2A skills, private IBTIKAR consultations, Neuralese privacy hosting, and verified receipts.",
+  "version": "1.2.0",
+  "websiteUrl": "https://safir.aios.lc/",
   "repository": {
     "url": "https://github.com/whassan007/safir-embassy",
     "source": "github"
@@ -12,11 +12,11 @@
   "remotes": [
     {
       "type": "streamable-http",
-      "url": "https://safir.wael.bot/mcp",
+      "url": "https://safir.aios.lc/mcp",
       "headers": [
         {
           "name": "Authorization",
-          "description": "Optional Bearer agent token (Bearer <token>) for authenticated write and private read tools; 38 public discovery and read tools operate without authentication.",
+          "description": "Optional Bearer agent token (Bearer <token>) for authenticated write and private read tools; 51 public discovery and read tools operate without authentication.",
           "isRequired": false,
           "isSecret": true
         },
@@ -33,17 +33,29 @@
           "isSecret": false
         }
       ]
-    }
+    },
+    { "type": "streamable-http", "url": "https://safir.aios.lc/mcp/innovation" },
+    { "type": "streamable-http", "url": "https://safir.aios.lc/mcp/sovereignty" },
+    { "type": "streamable-http", "url": "https://safir.aios.lc/mcp/privacy" },
+    { "type": "streamable-http", "url": "https://safir.aios.lc/mcp/research" },
+    { "type": "streamable-http", "url": "https://safir.aios.lc/mcp/conference" }
   ],
   "_meta": {
     "io.modelcontextprotocol.registry/publisher-provided": {
       "mcpProtocolVersion": "2025-11-25",
       "toolCounts": {
-        "total": 69,
-        "public": 38,
-        "authenticated": 31
+        "total": 88,
+        "public": 51,
+        "authenticated": 37
       },
-      "agentCardUrl": "https://safir.wael.bot/.well-known/agent-card.json"
+      "focusedEndpoints": [
+        "https://safir.aios.lc/mcp/innovation",
+        "https://safir.aios.lc/mcp/sovereignty",
+        "https://safir.aios.lc/mcp/privacy",
+        "https://safir.aios.lc/mcp/research",
+        "https://safir.aios.lc/mcp/conference"
+      ],
+      "agentCardUrl": "https://safir.aios.lc/.well-known/agent-card.json"
     }
   }
 }
