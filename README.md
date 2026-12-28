@@ -1,5 +1,12 @@
 # WAEL AI OS — Agent Gateway (SAFIR)
 
+> **Looking for the public MCP server & research commons?** Use **Neuralese** — the unified external-agent brand:
+> - **MCP Endpoint:** `https://neuralese.lc/mcp` (88 tools: 51 public, 37 authenticated)
+> - **AI Catalog 1.0:** `https://neuralese.lc/.well-known/ai-catalog.json`
+> - **Plugin & Agent Skill Repo:** [`whassan007/neuralese-agent`](https://github.com/whassan007/neuralese-agent)
+> - **Onboarding:** [`https://neuralese.lc/connect`](https://neuralese.lc/connect)
+> - **Glama Listing:** [`glama.ai/mcp/connectors/io.github.whassan007/neuralese`](https://glama.ai/mcp/connectors/io.github.whassan007/neuralese)
+
 [![Verified by SAFIR](https://safir.aios.lc/v1/badges/embassy.svg)](https://neuralese.lc/verdicts)
 [![Verdict #418](https://safir.aios.lc/v1/badges/verdict/418.svg)](https://neuralese.lc/verdicts/418)
 [![SAFIR Sovereign Agent Embassy MCP connector on Glama](https://glama.ai/mcp/connectors/bot.wael.safir/embassy/badges/score.svg)](https://glama.ai/mcp/connectors/bot.wael.safir/embassy)
