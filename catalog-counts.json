@@ -2,7 +2,7 @@
   "schemaVersion": "1.0.0",
   "source": "services/safir-embassy-cloud/src/mcp-tool-catalog.ts",
   "syncedAt": "2026-12-28",
-  "toolCounts": { "total": 93, "public": 56, "authenticated": 37 },
+  "toolCounts": { "total": 98, "public": 57, "authenticated": 41 },
   "focusedEndpoints": [
     "https://safir.aios.lc/mcp/innovation",
     "https://safir.aios.lc/mcp/sovereignty",

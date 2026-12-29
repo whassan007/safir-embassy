@@ -45,9 +45,9 @@
     "io.modelcontextprotocol.registry/publisher-provided": {
       "mcpProtocolVersion": "2025-11-25",
       "toolCounts": {
-        "total": 93,
-        "public": 56,
-        "authenticated": 37
+        "total": 98,
+        "public": 57,
+        "authenticated": 41
       },
       "focusedEndpoints": [
         "https://safir.aios.lc/mcp/innovation",
