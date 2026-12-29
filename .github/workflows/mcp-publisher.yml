@@ -3,22 +3,64 @@
 name: Publish MCP Server
 
 on:
+  pull_request:
   workflow_dispatch:
+    inputs:
+      confirm_publish:
+        description: 'Confirm publish action'
+        type: boolean
+        default: false
 
 jobs:
-  publish:
+  validate:
     runs-on: ubuntu-latest
     permissions:
-      id-token: write
       contents: read
     steps:
-      - name: Checkout repository
+      - name: "Checkout repository"
         uses: actions/checkout@v4
 
-      - name: Validate server.json tool counts (69 tools: 38 public, 31 authenticated)
+      - name: "Validate manifest"
         run: |
-          jq -e '._meta["io.modelcontextprotocol.registry/publisher-provided"].toolCounts | .total == 69 and .public == 38 and .authenticated == 31' server.json
+          node scripts/validate-manifest.mjs
 
-      - name: Publish to Official MCP Registry
+  publish:
+    needs: validate
+    runs-on: ubuntu-latest
+    if: github.event_name == 'workflow_dispatch' && inputs.confirm_publish == true
+    permissions:
+      contents: read
+    steps:
+      - name: "Checkout repository"
+        uses: actions/checkout@v4
+
+      - name: "Install MCP Publisher"
         run: |
-          npx -y @modelcontextprotocol/publisher publish server.json
+          # NOTE: SHA-256 verification against the official release checksums should be
+          # pinned before production publishing.
+          curl -sSL "https://github.com/modelcontextprotocol/registry/releases/latest/download/mcp-publisher_linux_amd64.tar.gz" | tar -xz -C /usr/local/bin mcp-publisher
+
+      - name: "Preflight: verify private key is set"
+        run: |
+          if [ -z "$MCP_REGISTRY_DOMAIN_PRIVATE_KEY" ]; then
+            echo "::error::MCP_REGISTRY_DOMAIN_PRIVATE_KEY is not set. Cannot publish to the Official MCP Registry."
+            exit 1
+          fi
+        env:
+          MCP_REGISTRY_DOMAIN_PRIVATE_KEY: ${{ secrets.MCP_REGISTRY_DOMAIN_PRIVATE_KEY }}
+
+      - name: "Validate with MCP Publisher"
+        run: |
+          mcp-publisher validate server.json
+
+      - name: "Login to Official MCP Registry"
+        run: |
+          mcp-publisher login dns --domain=safir.wael.bot --private-key="$MCP_REGISTRY_DOMAIN_PRIVATE_KEY"
+        env:
+          MCP_REGISTRY_DOMAIN_PRIVATE_KEY: ${{ secrets.MCP_REGISTRY_DOMAIN_PRIVATE_KEY }}
+
+      - name: "Publish to Official MCP Registry"
+        run: |
+          mcp-publisher publish
+        env:
+          MCP_REGISTRY_DOMAIN_PRIVATE_KEY: ${{ secrets.MCP_REGISTRY_DOMAIN_PRIVATE_KEY }}
